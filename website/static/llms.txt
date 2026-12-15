@@ -1,0 +1,39 @@
+# React Native Zoom Reanimated
+
+> A pinch, pan and double-tap zoom component for React Native built on Reanimated and Gesture Handler, with Apple Photos-style rubber banding at 120fps.
+
+`react-native-zoom-reanimated` wraps any view in `<Zoom>` to make it zoomable, works inside a FlatList for an Apple Photos-style gallery, and offers a `useZoomGesture` hook for custom gesture trees. It supports Gesture Handler's v2 builder API and v3 hooks API. Peer dependencies: `react-native-reanimated` and `react-native-gesture-handler`.
+
+Install:
+
+```bash
+yarn add react-native-zoom-reanimated
+```
+
+Minimal use:
+
+```tsx
+import Zoom from 'react-native-zoom-reanimated'
+
+<Zoom>
+  <Image source={{ uri }} style={{ width, height }} />
+</Zoom>
+```
+
+## Docs
+
+- [Introduction](https://kesha-antonov.com/react-native-zoom-reanimated): what the library does and its features
+- [Installation](https://kesha-antonov.com/react-native-zoom-reanimated/installation): requirements and peer dependencies
+- [Usage](https://kesha-antonov.com/react-native-zoom-reanimated/usage): worked examples, including an Apple Photos-style gallery
+- [API reference](https://kesha-antonov.com/react-native-zoom-reanimated/api): every prop of Zoom, DoubleTapConfig and ScrollableRef
+- [The useZoomGesture hook](https://kesha-antonov.com/react-native-zoom-reanimated/hook): build your own zoomable view
+- [Gesture Handler v2 / v3 API](https://kesha-antonov.com/react-native-zoom-reanimated/gesture-api): how the gesture API is detected
+
+## Optional
+
+- [Example app and platforms](https://kesha-antonov.com/react-native-zoom-reanimated/example-app)
+- [Contributing](https://kesha-antonov.com/react-native-zoom-reanimated/contributing)
+- [npm package](https://www.npmjs.com/package/react-native-zoom-reanimated)
+- [GitHub repository](https://github.com/kesha-antonov/react-native-zoom-reanimated)
+- [Changelog](https://github.com/kesha-antonov/react-native-zoom-reanimated/blob/main/CHANGELOG.md)
+- [Author: Kesha Antonov](https://kesha-antonov.com)
