@@ -36,7 +36,7 @@ const structuredData = {
   runtimePlatform: 'React Native',
   license: 'https://opensource.org/licenses/MIT',
   url: 'https://kesha-antonov.com/react-native-zoom-reanimated',
-  author: { '@type': 'Person', name: 'Kesha Antonov', url: 'https://kesha-antonov.com/' },
+  author: { '@type': 'Person', '@id': 'https://kesha-antonov.com/#person', name: 'Kesha Antonov', url: 'https://kesha-antonov.com/' },
 }
 
 // Every page gets that one date.
